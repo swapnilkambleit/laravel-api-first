@@ -147,9 +147,4 @@ php artisan test --filter=ProductTest
 - Uses **FormRequest validation** for clean controllers
 - Uses **SQLite memory database** for tests → fast & isolated
 - Extend with API Resources or Swagger docs for production
-
----
-
-## License
-MIT
-
+ 
